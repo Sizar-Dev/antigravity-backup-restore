@@ -1,0 +1,34 @@
+# Personal backups & snapshots (NEVER commit to GitHub)
+Backups/
+backup-*/
+FAILED-backup-*/
+pre-restore-safety-*/
+Antigravity-Safety-Backups/
+
+# Runtime logs & local error logs (contain local paths & timestamps)
+*.log
+
+# Local database / protobuf artifacts
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.pb
+*.pbtxt
+manifest.json
+RESTORE_GUIDE.md
+
+# Local GitHub staging folder (to avoid duplicating inside git history)
+github-ready/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Windows / Editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+*.tmp
